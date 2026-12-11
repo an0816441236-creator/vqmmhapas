@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f8f5ee">
+    <meta name="description" content="Vòng quay may mắn HAPAS. Nhấn nút ở tâm vòng quay để tham gia.">
+    <title>Vòng quay may mắn | HAPAS</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="wheel.js" defer></script>
+</head>
+<body>
+    <main class="poster">
+        <header class="poster-header">
+            <div class="brand" aria-label="HAPAS Bags & Accessories">
+                <span class="brand-name">HAPAS</span>
+                <span class="brand-line">BAGS &amp; ACCESSORIES</span>
+            </div>
+            <div class="ornament" aria-hidden="true"><span>✦</span></div>
+            <h1 id="game-title">Vòng quay <span>may mắn</span></h1>
+        </header>
+        <section class="game" aria-labelledby="game-title">
+            <div class="wheel-wrap">
+                <canvas id="wheel" width="900" height="900" role="img" aria-label="Vòng quay gồm 9 ô, có ô quà đặc biệt 1 chỉ vàng"></canvas>
+                <div class="pointer" aria-hidden="true"></div>
+                <button class="spin" id="spin" type="button" aria-label="HAPAS – Quay ngay">HAPAS</button>
+            </div>
+            <button class="button history-trigger" id="open-history" type="button" aria-haspopup="dialog">Xem lịch sử quay</button>
+        </section>
+    </main>
+
+    <dialog class="dialog" id="history" aria-labelledby="history-title">
+        <form method="dialog"><button class="close" aria-label="Đóng lịch sử">×</button></form>
+        <h2 id="history-title">Lịch sử quay</h2>
+        <p class="dialog-note">Kết quả được lưu trên trình duyệt này.</p>
+        <div id="history-list"></div>
+        <button class="button" id="clear-history" type="button" hidden>Xóa lịch sử trên thiết bị này</button>
+    </dialog>
+
+    <dialog class="dialog result-dialog" id="result" aria-labelledby="result-title" aria-describedby="result-caption">
+        <form method="dialog"><button class="close" aria-label="Đóng kết quả">×</button></form>
+        <div class="result-layout">
+            <h2 id="result-title"></h2>
+            <div class="result-art"><img class="result-image" id="result-image" alt=""></div>
+            <p class="result-caption" id="result-caption"></p>
+            <div class="result-actions">
+                <form method="dialog"><button class="button">Đóng</button></form>
+                <button class="button button-primary" id="result-history" type="button">Xem lịch sử quay</button>
+            </div>
+        </div>
+    </dialog>
+</body>
+</html>
