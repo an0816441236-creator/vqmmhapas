@@ -8,7 +8,7 @@ const prizes = [
     { id: 'gift-2', name: 'Bộ quà tặng HAPAS 2', lines: ['Bộ quà tặng', 'HAPAS 2'], image: 'prizes-navy/bo-qua-hapas-2.webp' },
     { id: 'gift-3', name: 'Bộ quà tặng HAPAS 3', lines: ['Bộ quà tặng', 'HAPAS 3'], image: 'prizes-navy/bo-qua-hapas-3.webp' },
     { id: 'watch', name: 'Đồng hồ HAPAS', lines: ['Đồng hồ HAPAS'], image: 'prizes-navy/dong-ho-hapas.webp' },
-    { id: 'gold', name: 'Quà đặc biệt · 1 chỉ vàng', lines: ['QUÀ ĐẶC BIỆT', '1 CHỈ', 'VÀNG'], image: 'prizes-navy/mot-chi-vang-sjc.webp' },
+    { id: 'gold', name: 'Ưu đãi đặc biệt · 1 chỉ vàng', lines: ['ƯU ĐÃI ĐẶC BIỆT', '1 CHỈ', 'VÀNG'], image: 'prizes-navy/uu-dai-dac-biet-1-chi-vang.webp' },
     { id: 'voucher', name: 'Voucher HAPAS 3.000.000 VNĐ', lines: ['Voucher HAPAS', '3.000.000 VNĐ'], image: 'prizes-navy/voucher-3-trieu.webp' },
     { id: 'no-prize', name: 'Chúc bạn may mắn lần sau', lines: ['Chúc bạn may', 'mắn lần sau'], image: 'prizes-navy/may-man-lan-sau.webp' },
 ];
